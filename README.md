@@ -1,9 +1,25 @@
 # Olá, eu sou o Izaias Ramos! 👋
-## 🚀 Desenvolvedor Fullstack | JavaScript & PHP
+## 🚀 Desenvolvedor Fullstack | JavaScript & PHP · São Paulo, SP
 
-Sou um desenvolvedor apaixonado por criar soluções web completas e performáticas. Atualmente, atuo como **Programador Fullstack na Wv_todoz**, onde sou responsável por projetos de alto impacto para clientes como a **Smart Fit** integrando o Front com APIs robustas, manipulando dados e fazendo validações seguras.
+**Izaias Bessa** (Izaias Ramos França de Bessa) · **Izaias Bessa Dev**
+
+Sou desenvolvedor fullstack em **São Paulo** e estou aberto a oportunidades como **Desenvolvedor Fullstack Junior 3**, **Front-end** ou **Back-end**. Também atendo como freelancer: **[criação de sites em São Paulo](https://www.izaiasbessa.com.br/)**, landing pages, sistemas web sob medida e automação de processos para pequenas e médias empresas.
+
+👉 Veja projetos, cases e como posso ajudar no **[portfólio Izaias Bessa Dev](https://www.izaiasbessa.com.br/)**.
+
+Atualmente atuo como **Programador Fullstack na Wv_todoz**, com projetos de alto impacto para clientes como a **Smart Fit** — integração de front com APIs robustas, manipulação de dados e validações seguras.
 
 Estou cursando **Engenharia de Software** (8º semestre).
+
+---
+
+### 🌐 Portfólio & serviços (freela)
+
+| | |
+|---|---|
+| **Site** | [www.izaiasbessa.com.br](https://www.izaiasbessa.com.br/) — portfólio e contato comercial |
+| **Instagram** | [@izaiasdev](https://www.instagram.com/izaiasdev/) — bastidores e novidades |
+| **Foco** | Sites e landing pages · sistemas web customizados · automação para PMEs em SP e remoto |
 
 ---
 
@@ -52,7 +68,7 @@ Grande parte do meu trabalho diário ocorre em repositórios corporativos privad
 A imagem abaixo demonstra minha frequência de commits, contribuições contínuas e atuação ativa em projetos reais em produção:
 
 <div align="center">
-  <img width="933" height="875" alt="image" src="https://github.com/user-attachments/assets/5e60c661-6faa-4441-94ed-e9a53ac6b71a" />
+  <img width="933" height="875" alt="Contribuições em repositórios privados — Izaias Ramos desenvolvedor fullstack" src="https://github.com/user-attachments/assets/5e60c661-6faa-4441-94ed-e9a53ac6b71a" />
 </div> <br/>
 
 > Por questões de confidencialidade, os repositórios exibidos são privados.  
@@ -62,13 +78,13 @@ A imagem abaixo demonstra minha frequência de commits, contribuições contínu
 
 <div align="center">
   <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=izaiasramos&theme=dracula&hide_border=true" />  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=izaiasramos&theme=dracula&hide_border=true" alt="GitHub streak — izaiasramos" />  
 </div>
 
 ### 📫 Vamos nos conectar?
 
-* **LinkedIn:** <a href="https://www.linkedin.com/in/izaias-ramosdesenvolvedor" target="_blank">https://www.linkedin.com/in/izaias-ramosdesenvolvedor</a>
-* **Email:** <a href="mailto:izaiasr232@gmail.com" target="_blank">izaiasr232@gmail.com</a>
-* **WhatsApp:** <a href="https://wa.me/11998110569" target="_blank">(11)99811-0569</a>
-
-
+* **Portfólio:** <a href="https://www.izaiasbessa.com.br/" target="_blank" rel="noopener noreferrer">izaiasbessa.com.br</a>
+* **Instagram:** <a href="https://www.instagram.com/izaiasdev/" target="_blank" rel="noopener noreferrer">@izaiasdev</a>
+* **LinkedIn:** <a href="https://www.linkedin.com/in/izaias-ramosdesenvolvedor" target="_blank" rel="noopener noreferrer">linkedin.com/in/izaias-ramosdesenvolvedor</a>
+* **Email:** <a href="mailto:izaiasr232@gmail.com">izaiasr232@gmail.com</a>
+* **WhatsApp:** <a href="https://wa.me/11998110569" target="_blank" rel="noopener noreferrer">(11) 99811-0569</a>
